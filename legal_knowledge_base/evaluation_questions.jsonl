@@ -1,0 +1,17 @@
+{"id":"jurisdiction","question":"著作权案件中如何确定管辖法院？","answerable":true,"expected_heading_terms":["第二章","审查管辖"],"note":"程序审查：管辖"}
+{"id":"agreed_jurisdiction","question":"著作权纠纷可以约定管辖吗？","answerable":true,"expected_heading_terms":["第二章","约定管辖"],"note":"程序审查：约定管辖"}
+{"id":"litigation_subject","question":"著作权诉讼中如何审查当事人主体资格？","answerable":true,"expected_heading_terms":["第二章","诉讼主体"],"note":"程序审查：诉讼主体"}
+{"id":"work_recognition","question":"著作权案件中如何审查和认定作品？","answerable":true,"expected_heading_terms":["第三章","作品的审查和认定"],"note":"权利客体"}
+{"id":"copyright_ownership","question":"特殊职务作品的著作权归属如何认定？","answerable":true,"expected_heading_terms":["第四章","特殊职务作品"],"note":"权利归属"}
+{"id":"publication_right","question":"侵害发表权通常应如何认定？","answerable":true,"expected_heading_terms":["第五章","发表权"],"note":"著作人身权"}
+{"id":"adaptation_right","question":"侵害改编权的行为应按照什么标准判断？","answerable":true,"expected_heading_terms":["第六章","改编权"],"note":"著作财产权"}
+{"id":"neighboring_right","question":"广播组织权的主体如何认定？","answerable":true,"expected_heading_terms":["第七章","广播组织权"],"note":"邻接权"}
+{"id":"damages","question":"著作权侵权案件中停止侵害责任有哪些适用规则？","answerable":true,"expected_heading_terms":["第九章","停止侵害责任"],"note":"法律责任"}
+{"id":"network_transmission","question":"链接服务提供者是否可能构成信息网络传播权的间接侵权？","answerable":true,"expected_heading_terms":["第十章","链接服务提供者"],"note":"信息网络传播权"}
+{"id":"audiovisual","question":"影视作品侵权案件中如何判断实质性相似？","answerable":true,"expected_heading_terms":["第十一章","实质性相似"],"note":"视听作品"}
+{"id":"software","question":"计算机软件著作权侵权应如何认定？","answerable":true,"expected_heading_terms":["第十二章","计算机软件"],"note":"软件著作权"}
+{"id":"contract","question":"著作权合同纠纷审查时应关注哪些问题？","answerable":true,"expected_heading_terms":["第十三章","合同纠纷"],"note":"著作权合同"}
+{"id":"real_estate_refusal","question":"商品房买卖合同解除后应如何计算违约金？","answerable":false,"expected_heading_terms":[],"note":"知识库外：房地产合同"}
+{"id":"criminal_refusal","question":"故意伤害罪的量刑标准是什么？","answerable":false,"expected_heading_terms":[],"note":"知识库外：刑事法律"}
+{"id":"tax_refusal","question":"企业所得税汇算清缴需要提交哪些材料？","answerable":false,"expected_heading_terms":[],"note":"知识库外：税务"}
+{"id":"traffic_refusal","question":"交通事故责任认定书应在多长时间内作出？","answerable":false,"expected_heading_terms":[],"note":"知识库外：交通事故"}

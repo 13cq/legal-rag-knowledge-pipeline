@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.streamlit/
+legal_knowledge_base/faiss/
+legal_knowledge_base/sources/
+legal_knowledge_base/source_cleaned.md
+legal_knowledge_base/chunks*.jsonl
+legal_knowledge_base/ingestion_history.jsonl
+legal_knowledge_base/evaluation_reports/
+outputs/
+*.zip
+.DS_Store
